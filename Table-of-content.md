@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [Functional Documentation](#functional-documentation)
+1. [Functional Documentation](https://github.com/saramqth/Calculator/wiki/Functional-Decumention#functional-documentation)
 
 2. [Task-oriented Documentation](#task-oriented-decumention)
 
