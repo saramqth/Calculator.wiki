@@ -4,7 +4,7 @@
 
 ### Opreations:
 
-#### 1. The Substraction Opreation (-):
+#### 2. The Substraction Opreation (-):
 The process of finding the difffrence between two more numbers.
 
 <div align="left">
