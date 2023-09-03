@@ -2,7 +2,7 @@
 
 1. [Functional Documentation](https://github.com/saramqth/Calculator/wiki/Functional-Decumention#functional-documentation)
 
-2. [Task-oriented Documentation](#task-oriented-decumention)
+2. [Task-oriented Documentation](https://github.com/saramqth/Calculator/wiki/Task-Oriented-Decumention#task-oriented-decumention)
 
 
 #### contact me here!
