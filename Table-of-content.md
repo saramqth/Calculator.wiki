@@ -1,5 +1,5 @@
 ## Table of Contents
 
-1 | [Functional Documentation]()
+1. [Functional Documentation]()
 
-2 | [Task-oriented Documentation]()
+2. [Task-oriented Documentation]()
