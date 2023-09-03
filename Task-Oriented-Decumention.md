@@ -4,12 +4,14 @@
 
 ### Opreations:
 
-| Functions | Description |
-| :-: | --- |
-| Addition (+) | Adds two numbers |
-| Subtraction (-) | Subtracts one number from another |
-| Multiplication (*) | Multiplies two numbers |
-| Division (/) | Divides one number by another |
+#### 1. The Addition Opreation (+):
+The process of combining two or more numbers.
+
+<div align="left">
+<a herf="https://youtu.be/O4xH6zpVrXw?si=2Zp9FhSt0Wv3FgC9">
+<img src="https://img.youtube.com/sii/2Zp9FhSt0Wv3FgC9/0.jpg"
+style="width:60%;">
+</a>
 
 
-
+</div>
